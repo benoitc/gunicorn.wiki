@@ -1,8 +1,8 @@
-**Gunicorn** uses GitHub for the project management. GitHub issues are used for 3 different purposes:
+**Gunicorn** uses [GitHub for the project management](https://github.com/benoitc/gunicorn/projects). GitHub issues are used for 3 different purposes:
 
-* Bug tracker
-* Forum
-* Mailing list
+* [Bug tracker](https://github.com/benoitc/gunicorn/projects/2)
+* [Forum](https://github.com/benoitc/gunicorn/projects/4)
+* [Mailing list](https://github.com/benoitc/gunicorn/projects/3)
 
 Because of these different usages, a high level of organization is needed.
 
